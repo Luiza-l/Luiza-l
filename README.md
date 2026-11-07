@@ -39,12 +39,15 @@
 
 <!-- Estatísticas com classificação C+ -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Luiza-l&show_icons=true&hide_border=true&title_color=E9A1AB&icon_color=CF7580&text_color=F2DEE0&bg_color=00000000" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&show_icons=true&hide_border=true&title_color=741012&icon_color=9C3541&text_color=42272A&bg_color=00000000" alt="GitHub Stats" />
-</picture>
 
-<!-- Linguagens: tema claro e escuro -->
+### 📊 GitHub Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Luiza-l&hide=contribs&show_icons=true&hide_border=true&title_color=E9A1AB&icon_color=CF7580&text_color=F2DEE0&bg_color=00000000" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&hide=contribs&show_icons=true&hide_border=true&title_color=741012&icon_color=9C3541&text_color=42272A&bg_color=00000000" alt="GitHub Stats" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=E9A1AB&text_color=F2DEE0&bg_color=00000000" />
@@ -52,6 +55,9 @@
 </picture>
 
 </div>
+
+
+
 
 ---
 
