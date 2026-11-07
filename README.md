@@ -25,10 +25,11 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,java,mysql,supabase,git,github,vscode&theme=dark&perline=7" />
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,java,mysql,supabase,git,github,vscode&theme=light&perline=7" alt="Tech Stack" />
-</picture>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=java,mysql,supabase,git,github,vscode&theme=dark" alt="Outras tecnologias" />
 
 </div>
 
