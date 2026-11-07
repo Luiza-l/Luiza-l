@@ -1,30 +1,24 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4B1720,50:741012,100:B77990&height=190&section=header&text=Maria%20Luiza&fontColor=FFF0EC&fontSize=42&fontAlignY=36&animation=fadeIn&desc=Software%20Development%20Student&descAlignY=58&descSize=17" alt="Red Velvet Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEB8F5,50:C8A2F5,100:9E91F6&height=180&section=header&text=Hello,%20I'm%20Luiza%20♡&fontSize=35&fontColor=34224F&animation=fadeIn&fontAlignY=35" />
 
-<br>
+### ✦ Software Development Student ✦
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=CE9299&center=true&vCenter=true&width=500&height=55&lines=Hello%2C+welcome+to+my+GitHub!;Full+Stack+Developer+in+progress;Learning%2C+creating+and+evolving;Where+creativity+meets+technology" alt="Typing Animation" />
+*Learning, creating & evolving.*
 
-<br>
-
-*✧ Where creativity meets technology ✧*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=C79BED&center=true&vCenter=true&width=460&lines=Full+Stack+Developer+in+progress;Passionate+about+technology;Always+learning+something+new" alt="Typing SVG" />
 
 </div>
 
 ---
 
-### ✧ About Me
+### ☁️ About me
 
 - 🎓 Estudante de Desenvolvimento de Sistemas
-- 💻 Explorando o universo do desenvolvimento Full Stack
-- 🌷 Interesse em criar interfaces bonitas e funcionais
-- 📚 Sempre aprendendo novas tecnologias e aprimorando minhas habilidades
+- 📚 Aprendendo novas tecnologias e aprimorando minhas habilidades
 
-<br>
-
-### ✧ Tech Stack
+### 🪻 Tech Stack
 
 <div align="center">
 
@@ -32,25 +26,13 @@
 
 </div>
 
-<br>
+### 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Frontend-741012?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Backend-741012?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Database-741012?style=for-the-badge&logoColor=white" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&show_icons=true&hide_border=true&title_color=C8A2F5&icon_color=D8B4FE&text_color=DCD3E8&bg_color=00000000" alt="GitHub Stats" />
 
-</div>
-
----
-
-### ✧ GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&show_icons=true&hide_rank=true&hide_border=true&title_color=E6B0B3&icon_color=BB6470&text_color=F0D9D9&bg_color=1B0D10" alt="GitHub Stats" />
-
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=E6B0B3&text_color=F0D9D9&bg_color=1B0D10" alt="Top Languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=C8A2F5&text_color=DCD3E8&bg_color=00000000" alt="Top Languages" />
 
 </div>
 
@@ -58,16 +40,8 @@
 
 <div align="center">
 
-<br>
+### ♡ Code, create, learn, repeat ♡
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=CE9299&center=true&vCenter=true&width=440&height=45&lines=Creating%2C+learning%2C+becoming;One+line+of+code+at+a+time" alt="Footer Animation" />
-
-<br>
-
-♡ *Code, create, learn, repeat* ♡
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4B1720,50:741012,100:B77990&height=110&section=footer" alt="Red Velvet Footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEB8F5,50:C8A2F5,100:9E91F6&height=110&section=footer" />
 
 </div>
