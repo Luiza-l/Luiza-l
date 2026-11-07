@@ -1,25 +1,38 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E9B9F4,100:A995F9&height=160&section=header&text=Hello,%20I'm%20Luiza&fontSize=35&fontColor=34224F&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEB8F5,50:C8A2F5,100:9E91F6&height=180&section=header&text=Hello,%20I'm%20Luiza%20♡&fontSize=35&fontColor=34224F&animation=fadeIn&fontAlignY=35" />
 
-### ♡ Software Developer in Progress ♡
+### ✦ Software Development Student ✦
 
-*✦ learning · building · growing ✦*
+*Learning, creating & evolving.*
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=C79BED&center=true&vCenter=true&width=460&lines=Full+Stack+Developer+in+progress;Passionate+about+technology;Always+learning+something+new" alt="Typing SVG" />
 
 </div>
 
 ---
 
-### ☁️ A little about me
+### ☁️ About me
 
 - 🎓 Estudante de Desenvolvimento de Sistemas
-- 📚 Sempre explorando novas tecnologias
+- 📚 Aprendendo novas tecnologias e aprimorando minhas habilidades
 
-### 🪻 My Tech Stack
+### 🪻 Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,java,mysql,supabase,git,github,vscode&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,java,mysql,supabase,git,github,vscode&theme=dark&perline=7" alt="Tech Stack" />
+
+</div>
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&show_icons=true&hide_border=true&title_color=C8A2F5&icon_color=D8B4FE&text_color=DCD3E8&bg_color=00000000" alt="GitHub Stats" />
+
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=C8A2F5&text_color=DCD3E8&bg_color=00000000" alt="Top Languages" />
 
 </div>
 
@@ -27,8 +40,8 @@
 
 <div align="center">
 
-*♡ Made of curiosity and a little bit of code ♡*
+### ♡ Code, create, learn, repeat ♡
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E9B9F4,100:A995F9&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEB8F5,50:C8A2F5,100:9E91F6&height=110&section=footer" />
 
 </div>
