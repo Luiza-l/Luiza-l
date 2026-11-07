@@ -1,41 +1,46 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:171329,100:6045A0&height=130&section=header&text=LU!ZA.DEV&fontColor=E8DFFF&fontSize=36" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEC4F6,50:CBB0F6,100:A39AF7&height=230&section=header&text=Hello,%20I'm%20Luiza%20♡&fontSize=54&fontColor=33214D&animation=fadeIn&fontAlignY=37" />
 
-# Hi, I'm Luiza ✦
+### ✦ Software Development Student ✦
 
-### I turn ideas into code.
+*Learning, creating & evolving.*
 
-`Software Development Student`
-
-</div>
-
----
-
-### 01 / ABOUT
-
-Desenvolvedora em formação, interessada em aplicações web, interfaces e soluções criativas.
-
-### 02 / TECH STACK
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,java,mysql,supabase,git,vscode&theme=dark&perline=5" />
-
-</div>
-
-### 03 / ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Luiza-l&bg_color=171329&color=BAA3FF&line=9273DB&point=E9D8FF&area=true&hide_border=true" width="95%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=C79BED&center=true&vCenter=true&width=460&lines=Full+Stack+Developer+in+progress;Passionate+about+technology;Always+learning+something+new" alt="Typing SVG" />
 
 </div>
 
 ---
 
+### ☁️ About me
+
+- 🎓 Estudante de Desenvolvimento de Sistemas
+- 📚 Aprendendo novas tecnologias e aprimorando minhas habilidades
+
+### 🪻 Tech Stack
+
 <div align="center">
 
-`< code is my creative space />`
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,java,mysql,supabase,git,github,vscode&theme=dark&perline=7" alt="Tech Stack" />
+
+</div>
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&show_icons=true&hide_border=true&title_color=C8A2F5&icon_color=D8B4FE&text_color=DCD3E8&bg_color=00000000" alt="GitHub Stats" />
+
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=C8A2F5&text_color=DCD3E8&bg_color=00000000" alt="Top Languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ♡ Code, create, learn, repeat ♡
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EEC4F6,50:CBB0F6,100:A39AF7&height=110&section=footer" />
 
 </div>
