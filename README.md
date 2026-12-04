@@ -64,8 +64,6 @@ Olá! Sou estudante de Desenvolvimento de Sistemas e Desenvolvimento Web, intere
 
 <div align="center">
 
-### ✦ Codificar, criar, aprender e evoluir. ✦
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0A0C,50:741012,100:A32C38&height=110&section=footer" />
 
 </div>
