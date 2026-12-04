@@ -1,38 +1,25 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4A0A0C,50:741012,100:A32C38&amp;height=210&amp;section=header&amp;text=Ol%C3%A1%2C%20eu%20sou%20a%20Luiza&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38" alt="Olá, eu sou a Luiza" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:300810,100:64152A&amp;height=155&amp;section=header&amp;text=%3E%20Luiza&amp;fontSize=52&amp;fontColor=FFE8EE" alt="> Luiza" />
 
-  <h3>✦ Estudante de Desenvolvimento de Software ✦</h3>
-  <p><em>Aprendendo, criando e evoluindo.</em></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;pause=1100&amp;color=F0A4B8&amp;center=true&amp;width=330&amp;lines=Estudante+de+Desenvolvimento;Full+stack+em+forma%C3%A7%C3%A3o" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;pause=1100&amp;color=791C38&amp;center=true&amp;width=330&amp;lines=Estudante+de+Desenvolvimento;Full+stack+em+forma%C3%A7%C3%A3o" alt="Estudante de Desenvolvimento · Full stack em formação" />
+  </picture>
 </div>
 
----
+## `> sobre`
 
-## ✦ Sobre mim
+Estudo Desenvolvimento de Sistemas e Desenvolvimento Web. Estou ampliando minha base em front-end, back-end e bancos de dados.
 
-- Estudo Desenvolvimento de Sistemas e Desenvolvimento Web.
-- Estou aprendendo novas tecnologias para atuar como desenvolvedora full stack.
+## `> tecnologias`
 
-## ✦ Tecnologias
+- **Front-end** · HTML, CSS, JavaScript, TypeScript, React, Next.js e Tailwind CSS
+- **Back-end e dados** · Java, MySQL e Supabase
+- **Ferramentas** · Git, GitHub e VS Code
 
-<div align="center">
-  <p><strong>Front-end</strong></p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js e Tailwind CSS" />
-
-  <p><strong>Back-end, dados e ferramentas</strong></p>
-  <img src="https://skillicons.dev/icons?i=java,mysql,supabase,git,github,vscode&amp;theme=dark" alt="Java, MySQL, Supabase, Git, GitHub e VS Code" />
-</div>
-
-## ✦ GitHub em números
+## `> github`
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Luiza-l&amp;hide=contribs&amp;show_icons=true&amp;hide_border=true&amp;title_color=E9A1AB&amp;icon_color=CF7580&amp;text_color=F2DEE0&amp;bg_color=00000000" />
-    <img height="160" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&amp;hide=contribs&amp;show_icons=true&amp;hide_border=true&amp;title_color=741012&amp;icon_color=9C3541&amp;text_color=42272A&amp;bg_color=00000000" alt="Estatísticas do perfil de Luiza" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&amp;layout=compact&amp;hide_border=true&amp;title_color=E9A1AB&amp;text_color=F2DEE0&amp;bg_color=00000000" />
-    <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&amp;layout=compact&amp;hide_border=true&amp;title_color=741012&amp;text_color=42272A&amp;bg_color=00000000" alt="Linguagens mais usadas nos repositórios" />
-  </picture>
-
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4A0A0C,50:741012,100:A32C38&amp;height=95&amp;section=footer" alt="" />
+  <img width="467" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&amp;hide=contribs&amp;show_icons=true&amp;hide_border=true&amp;title_color=F3A8B8&amp;icon_color=E58DA3&amp;ring_color=CC8D9C&amp;text_color=F8E4E9&amp;bg_color=0F141A&amp;custom_title=Luiza%20Nunes%27%20GitHub%20Stats" alt="Estatísticas do GitHub de Luiza Nunes" />
+  <img width="300" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;title_color=F3A8B8&amp;text_color=F8E4E9&amp;bg_color=0F141A" alt="Seis linguagens mais usadas nos repositórios de Luiza" />
 </div>
