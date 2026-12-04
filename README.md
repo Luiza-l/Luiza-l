@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0A0C,50:741012,100:A32C38&height=230&section=header&text=Hello,%20I'm%20Luiza%20♡&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37" />
 
-### ✦ Software Development Student ✦
+###  Software Development Student 
 
 *Learning, creating & evolving.*
 
@@ -15,7 +15,7 @@
 
 ---
 
-### ☁️ About me
+### ☁️ Sobre mim
 
 - 🎓 Estudante de Desenvolvimento de Sistemas e Desenvolvimento Web
 - 📚 Aprendendo novas tecnologias e aprimorando minhas habilidades
@@ -32,14 +32,13 @@
 
 </div>
 
-### 📊 GitHub Stats
+### 📊 Estatísticas Github
 
 <div align="center">
 
 <!-- Estatísticas com classificação C+ -->
 
 
-### 📊 GitHub Stats
 
 <div align="center">
 
