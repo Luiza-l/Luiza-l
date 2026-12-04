@@ -1,70 +1,26 @@
-
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:300810,100:64152A&amp;height=155&amp;section=header&amp;text=%3E%20Luiza&amp;fontSize=52&amp;fontColor=FFE8EE" alt="&gt; Luiza" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0A0C,50:741012,100:A32C38&height=230&section=header&text=Hello,%20I'm%20Luiza%20♡&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37" />
-
-### ✦ Software Development Student ✦
-
-*Learning, creating & evolving.*
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=E9A1AB&center=true&vCenter=true&width=460&lines=Full+Stack+Developer+in+progress;Passionate+about+technology;Always+learning+something+new" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=741012&center=true&vCenter=true&width=460&lines=Full+Stack+Developer+in+progress;Passionate+about+technology;Always+learning+something+new" alt="Typing Animation" />
-</picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=3000&amp;pause=1100&amp;color=F0A4B8&amp;center=true&amp;vCenter=true&amp;width=330&amp;lines=Estudante+de+Desenvolvimento;Full+stack+em+forma%C3%A7%C3%A3o" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=3000&amp;pause=1100&amp;color=791C38&amp;center=true&amp;vCenter=true&amp;width=330&amp;lines=Estudante+de+Desenvolvimento;Full+stack+em+forma%C3%A7%C3%A3o" alt="Estudante de Desenvolvimento · Full stack em formação" />
+  </picture>
 </div>
 
----
+## `> sobre`
 
-### ☁️ About me
+Estudo Desenvolvimento de Sistemas e Desenvolvimento Web. Estou ampliando minha base em front-end, back-end e bancos de dados.
 
-- 🎓 Estudante de Desenvolvimento de Sistemas e Desenvolvimento Web
-- 📚 Aprendendo novas tecnologias e aprimorando minhas habilidades
+## `> tecnologias`
 
-### 🥀 Tech Stack
+- **Front-end** · HTML, CSS, JavaScript, TypeScript, React, Next.js e Tailwind CSS
+- **Back-end e dados** · Java, MySQL e Supabase
+- **Ferramentas** · Git, GitHub e VS Code
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend" />
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=java,mysql,supabase,git,github,vscode&theme=dark" alt="Outras tecnologias" />
-
-</div>
-
-### 📊 GitHub Stats
+## `> linguagens`
 
 <div align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&amp;layout=compact&amp;hide_border=true&amp;title_color=F0A4B8&amp;text_color=FFE8EE&amp;bg_color=300810" alt="Linguagens mais usadas nos repositórios de Luiza" />
 
-<!-- Estatísticas com classificação C+ -->
-
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Luiza-l&hide=contribs&show_icons=true&hide_border=true&title_color=E9A1AB&icon_color=CF7580&text_color=F2DEE0&bg_color=00000000" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&hide=contribs&show_icons=true&hide_border=true&title_color=741012&icon_color=9C3541&text_color=42272A&bg_color=00000000" alt="GitHub Stats" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=E9A1AB&text_color=F2DEE0&bg_color=00000000" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=741012&text_color=42272A&bg_color=00000000" alt="Top Languages" />
-</picture>
-
-</div>
-
-
-
-
----
-
-<div align="center">
-
-### ♡ Code, create, learn, repeat ♡
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0A0C,50:741012,100:A32C38&height=110&section=footer" />
-
+  <p><code>code · create · learn · repeat</code></p>
 </div>
