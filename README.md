@@ -2,9 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0A0C,50:741012,100:A32C38&height=230&section=header&text=Hello,%20I'm%20Luiza&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37" />
 
-### Software Development Student
-
-*Learning, creating & evolving.*
+### Estudante de Desenvolvimento de Sistemas - Etec PJ
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=E9A1AB&center=true&vCenter=true&width=460&lines=Full+Stack+Developer+in+progress;Passionate+about+technology;Always+learning+something+new" />
