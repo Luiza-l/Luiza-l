@@ -21,7 +21,6 @@ Olá! Sou estudante de Desenvolvimento de Sistemas e Desenvolvimento Web, intere
 - 🎓 Formação técnica em Desenvolvimento de Sistemas.
 - 💻 Interesse em desenvolvimento Web e Full Stack.
 - 📚 Sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
-- 🚀 Gosto de transformar ideias em projetos e aprender na prática.
 
 ---
 
