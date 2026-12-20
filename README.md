@@ -1,69 +1,131 @@
-
+````html
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0A0C,50:741012,100:A32C38&height=230&section=header&text=Ol%C3%A1,%20sou%20a%20Luiza&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:170608,50:4A0A0C,100:741012&height=8" />
 
-### Estudante de Desenvolvimento de Sistemas | ETEC Parque da Juventude
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=E9A1AB&center=true&vCenter=true&width=500&lines=Desenvolvedora+Full+Stack+em+forma%C3%A7%C3%A3o;Apaixonada+por+tecnologia;Sempre+aprendendo+algo+novo" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=741012&center=true&vCenter=true&width=500&lines=Desenvolvedora+Full+Stack+em+forma%C3%A7%C3%A3o;Apaixonada+por+tecnologia;Sempre+aprendendo+algo+novo" alt="Animação de texto" />
-</picture>
+<sub>LUISA.EXE / README.md</sub>
 
-</div>
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=13&duration=3000&pause=1000&color=A32C38&center=true&vCenter=true&width=500&lines=INITIALIZING+PROFILE...;LOADING+DEVELOPER+ENVIRONMENT...;WELCOME+TO+MY+GITHUB." />
+
+# Olá, eu sou a Luiza ✦
+
+**DESENVOLVIMENTO DE SISTEMAS · WEB DEVELOPMENT**
+
+`> estudante de tecnologia`
+
+`> construindo soluções, explorando ideias e aprendendo constantemente.`
+
+<br>
+
+```text
+C:\USERS\LUIZA> whoami
+
+  Desenvolvedora em formação
+  Interesse: Full Stack Development
+  Status: Always learning_
+````
+
+\<br>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=741012&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=741012\&height=2\&section=header)" />
+
+\</div>
+
+## ✦ Sobre mim
+
+Sou formada em Técnico em Desenvolvimento de Sistemas pela ETEC Parque da Juventude e em Desenvolvimento Web pelo Instituto Percorre.
+
+Tenho interesse em desenvolvimento web e criação de aplicações, buscando desenvolver soluções que unam lógica, funcionalidade e uma boa experiência para o usuário.
+
+Atualmente, continuo aprimorando meus conhecimentos em programação, explorando novas tecnologias e desenvolvendo projetos práticos.
+
+```bash
+$ cat developer.txt
+
+> Desenvolvimento Web
+> Desenvolvimento Full Stack
+> Banco de Dados
+> Sistemas Embarcados
+> Aprendizado contínuo
+```
 
 ---
 
-### ☁️ Sobre mim
+## ✦ Projetos em destaque
 
-Olá! Sou estudante de Desenvolvimento de Sistemas e Desenvolvimento Web, interessada em tecnologia e criação de soluções digitais.
+### [ConnectPet](https://connect-pet-app.vercel.app/)
 
-- 🎓 Formação técnica em Desenvolvimento de Sistemas.
-- 💻 Interesse em desenvolvimento Web e Full Stack.
-- 📚 Sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
+`WEB APPLICATION / FULL STACK`
 
----
+Plataforma desenvolvida como projeto de TCC, com o objetivo de conectar ONGs e pessoas interessadas na adoção responsável de animais.
 
-### 🥀 Tecnologias e ferramentas
+- Cadastro e autenticação de usuários.
+- Gerenciamento de anúncios de animais.
+- Sistema de candidaturas para adoção.
+- Comunicação entre usuários e organizações.
+- Integração com banco de dados e armazenamento de imagens.
 
-**Frontend**
+**Tecnologias utilizadas:**
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Tecnologias Frontend" />
-</div>
-
-**Backend, banco de dados e ferramentas**
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,mysql,supabase,git,github,vscode&theme=dark" alt="Tecnologias e ferramentas" />
-</div>
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL`
 
 ---
 
-### 📊 Estatísticas do GitHub
+## ✦ Stack & Ferramentas
 
-<div align="center">
+**FRONTEND**
 
-<a href="https://github.com/Luiza-l">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Luiza-l&hide=contribs&show_icons=true&hide_border=true&title_color=E9A1AB&icon_color=CF7580&text_color=F2DEE0&bg_color=00000000" />
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&hide=contribs&show_icons=true&hide_border=true&title_color=741012&icon_color=9C3541&text_color=42272A&bg_color=00000000" alt="Estatísticas do GitHub" />
-  </picture>
-</a>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind\&theme=dark)" />
+\</div>
 
-<a href="https://github.com/Luiza-l">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=E9A1AB&text_color=F2DEE0&bg_color=00000000" />
-    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=741012&text_color=42272A&bg_color=00000000" alt="Linguagens mais utilizadas" />
-  </picture>
-</a>
+**BACKEND & DATABASE**
 
-</div>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=java,mysql,supabase&theme=dark](https://skillicons.dev/icons?i=java,mysql,supabase\&theme=dark)" />
+\</div>
+
+**TOOLS & ENVIRONMENT**
+
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,arduino\&theme=dark)" />
+\</div>
 
 ---
 
-<div align="center">
+## ✦ GitHub Activity
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0A0C,50:741012,100:A32C38&height=110&section=footer" />
+\<div align="center">
 
-</div>
+\<a href="[https://github.com/Luiza-l](https://github.com/Luiza-l)"> \<img height="165" src="[https://github-stats-extended.vercel.app/api?username=Luiza-l&hide=contribs&show_icons=true&hide_border=true&title_color=E9A1AB&icon_color=A32C38&text_color=D8C4C6&bg_color=00000000](https://github-stats-extended.vercel.app/api?username=Luiza-l\&hide=contribs\&show_icons=true\&hide_border=true\&title_color=E9A1AB\&icon_color=A32C38\&text_color=D8C4C6\&bg_color=00000000)" /> \</a>
+
+\<a href="[https://github.com/Luiza-l](https://github.com/Luiza-l)"> \<img height="165" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=E9A1AB&text_color=D8C4C6&bg_color=00000000](https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l\&layout=compact\&hide_border=true\&title_color=E9A1AB\&text_color=D8C4C6\&bg_color=00000000)" /> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## ✦ Let's connect
+
+\<a href="[https://github.com/Luiza-l](https://github.com/Luiza-l)"> \<img src="[https://img.shields.io/badge/GITHUB-741012?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-741012?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-4A0A0C?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-4A0A0C?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+
+\<br>\<br>
+
+\<sub>「 Every line of code is another step forward. 」\</sub>
+
+\<br>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:741012,100:170608&height=8&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:741012,100:170608\&height=8\&section=footer)" />
+
+\<sub>END OF FILE · README.md · 2026\</sub>
+
+\</div>
+\`\`\`
