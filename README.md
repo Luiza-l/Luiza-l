@@ -1,11 +1,10 @@
-````html
-<div align="center">
+ <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:170608,50:4A0A0C,100:741012&height=8" />
 
 <br>
 
-<sub>LUISA.EXE / README.md</sub>
+<sub> LUIZA.EXE / README.md </sub>
 
 <br><br>
 
@@ -21,19 +20,17 @@
 
 <br>
 
-```text
+<pre align="left">
 C:\USERS\LUIZA> whoami
 
   Desenvolvedora em formação
   Interesse: Full Stack Development
   Status: Always learning_
-````
+</pre>
 
-\<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=741012&height=2" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=741012&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=741012\&height=2\&section=header)" />
-
-\</div>
+</div>
 
 ## ✦ Sobre mim
 
@@ -43,7 +40,7 @@ Tenho interesse em desenvolvimento web e criação de aplicações, buscando des
 
 Atualmente, continuo aprimorando meus conhecimentos em programação, explorando novas tecnologias e desenvolvendo projetos práticos.
 
-```bash
+<pre>
 $ cat developer.txt
 
 > Desenvolvimento Web
@@ -51,7 +48,7 @@ $ cat developer.txt
 > Banco de Dados
 > Sistemas Embarcados
 > Aprendizado contínuo
-```
+</pre>
 
 ---
 
@@ -79,53 +76,56 @@ Plataforma desenvolvida como projeto de TCC, com o objetivo de conectar ONGs e p
 
 **FRONTEND**
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind\&theme=dark)" />
-\</div>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" />
+</div>
 
 **BACKEND & DATABASE**
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=java,mysql,supabase&theme=dark](https://skillicons.dev/icons?i=java,mysql,supabase\&theme=dark)" />
-\</div>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=java,mysql,supabase&theme=dark" />
+</div>
 
 **TOOLS & ENVIRONMENT**
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,arduino\&theme=dark)" />
-\</div>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark" />
+</div>
 
 ---
 
 ## ✦ GitHub Activity
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Luiza-l](https://github.com/Luiza-l)"> \<img height="165" src="[https://github-stats-extended.vercel.app/api?username=Luiza-l&hide=contribs&show_icons=true&hide_border=true&title_color=E9A1AB&icon_color=A32C38&text_color=D8C4C6&bg_color=00000000](https://github-stats-extended.vercel.app/api?username=Luiza-l\&hide=contribs\&show_icons=true\&hide_border=true\&title_color=E9A1AB\&icon_color=A32C38\&text_color=D8C4C6\&bg_color=00000000)" /> \</a>
+<a href="https://github.com/Luiza-l">
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Luiza-l&hide=contribs&show_icons=true&hide_border=true&title_color=E9A1AB&icon_color=A32C38&text_color=D8C4C6&bg_color=00000000" />
+</a>
 
-\<a href="[https://github.com/Luiza-l](https://github.com/Luiza-l)"> \<img height="165" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=E9A1AB&text_color=D8C4C6&bg_color=00000000](https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l\&layout=compact\&hide_border=true\&title_color=E9A1AB\&text_color=D8C4C6\&bg_color=00000000)" /> \</a>
+<a href="https://github.com/Luiza-l">
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luiza-l&layout=compact&hide_border=true&title_color=E9A1AB&text_color=D8C4C6&bg_color=00000000" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## ✦ Let's connect
 
-\<a href="[https://github.com/Luiza-l](https://github.com/Luiza-l)"> \<img src="[https://img.shields.io/badge/GITHUB-741012?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-741012?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/Luiza-l">
+<img src="https://img.shields.io/badge/GITHUB-741012?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-4A0A0C?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-4A0A0C?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+<br><br>
 
-\<br>\<br>
+<sub>「 Every line of code is another step forward. 」</sub>
 
-\<sub>「 Every line of code is another step forward. 」\</sub>
+<br><br>
 
-\<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:741012,100:170608&height=8&section=footer" />
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:741012,100:170608&height=8&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:741012,100:170608\&height=8\&section=footer)" />
+<sub>END OF FILE · README.md · 2026</sub>
 
-\<sub>END OF FILE · README.md · 2026\</sub>
-
-\</div>
-\`\`\`
+</div>
